@@ -16,3 +16,11 @@
 * ¿Cómo lo apliqué? Ayudé a ordenar prioridades, aclarar dudas del grupo y mantener el enfoque en el objetivo de la sesión.
 
 * ¿A qué me comprometo? Proponer soluciones estructuradas y apoyar a mis compañeros cuando haya bloqueos, respetando los roles definidos.
+
+## Mision #3 Daily y Retrospectiva
+
+* ¿Qué aprendí? Las dailies breves y las retrospectivas honestas permiten detectar desalineaciones a tiempo sin convertir el seguimiento en un interrogatorio.
+
+* ¿Cómo lo apliqué? Participando en la identificación de mejoras del proceso.
+
+* ¿A qué me comprometo? Registrar mis actualizaciones antes de cada reunión y dar retroalimentación constructiva basada en hechos.
