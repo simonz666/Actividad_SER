@@ -43,8 +43,16 @@
 
 ## Misión #6 Emociones en Juego
 
-¿Qué aprendí? Identificar la emoción inicial (frustración, presión o duda) ayuda a separar lo que siento de la decisión que debo tomar.
+* ¿Qué aprendí? Identificar la emoción inicial (frustración, presión o duda) ayuda a separar lo que siento de la decisión que debo tomar.
 
-¿Cómo lo apliqué? Hice una pausa breve ante la presión del ejercicio para priorizar el siguiente paso en lugar de responder de forma impulsiva.
+* ¿Cómo lo apliqué? Hice una pausa breve ante la presión del ejercicio para priorizar el siguiente paso en lugar de responder de forma impulsiva.
 
-¿A qué me comprometo? Practicar la autorregulación en momentos de alta carga laboral y pedir apoyo cuando la saturación afecte la calidad.
+* ¿A qué me comprometo? Practicar la autorregulación en momentos de alta carga laboral y pedir apoyo cuando la saturación afecte la calidad.
+
+## Misión #7 Cambio de Requerimientos / Mi Versión Profesional
+
+* ¿Qué aprendí? La adaptabilidad requiere combinar flexibilidad frente a cambios con un método constante de actualización técnica.
+
+* ¿Cómo lo apliqué? Reorganicé el enfoque de la entrega cuando cambiaron las condiciones sin descartar el trabajo reutilizable.
+
+* ¿A qué me comprometo? Dedicar bloques semanales fijos al estudio práctico.
