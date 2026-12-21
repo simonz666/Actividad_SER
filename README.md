@@ -40,3 +40,11 @@
 * ¿Cómo lo apliqué? Aplique el trabajo en equipo durante clase donde cada persona del equipo ocupaba un rol en el.
 
 * ¿A qué me comprometo? Mantener la calma ante fallos y dejar registro de la causa raíz para evitar reincidencias.
+
+## Misión #6 Emociones en Juego
+
+¿Qué aprendí? Identificar la emoción inicial (frustración, presión o duda) ayuda a separar lo que siento de la decisión que debo tomar.
+
+¿Cómo lo apliqué? Hice una pausa breve ante la presión del ejercicio para priorizar el siguiente paso en lugar de responder de forma impulsiva.
+
+¿A qué me comprometo? Practicar la autorregulación en momentos de alta carga laboral y pedir apoyo cuando la saturación afecte la calidad.
