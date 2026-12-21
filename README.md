@@ -32,3 +32,11 @@
 * ¿Cómo lo apliqué? Precenciando un ejemplo en clase que me ayudo a entender como se le habla a un cliente 
 
 * ¿A qué me comprometo? Adaptar el nivel de detalle de mis mensajes según la audiencia antes de enviar correos, mensajes o demos.
+
+## Misión #5 Debugging de la Vida Real
+
+* ¿Qué aprendí? Depurar en equipo es más rápido cuando se formulan hipótesis verificables en lugar de probar cambios al azar.
+
+* ¿Cómo lo apliqué? Aplique el trabajo en equipo durante clase donde cada persona del equipo ocupaba un rol en el.
+
+* ¿A qué me comprometo? Mantener la calma ante fallos y dejar registro de la causa raíz para evitar reincidencias.
