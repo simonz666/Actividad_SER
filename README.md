@@ -24,3 +24,11 @@
 * ¿Cómo lo apliqué? Participando en la identificación de mejoras del proceso.
 
 * ¿A qué me comprometo? Registrar mis actualizaciones antes de cada reunión y dar retroalimentación constructiva basada en hechos.
+
+## Mision #4 Traducir Código a Personas
+
+* ¿Qué aprendí? Explicar decisiones técnicas en términos de impacto y negocio reduce malentendidos con perfiles no técnicos.
+
+* ¿Cómo lo apliqué? Precenciando un ejemplo en clase que me ayudo a entender como se le habla a un cliente 
+
+* ¿A qué me comprometo? Adaptar el nivel de detalle de mis mensajes según la audiencia antes de enviar correos, mensajes o demos.
