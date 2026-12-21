@@ -56,3 +56,9 @@
 * ¿Cómo lo apliqué? Reorganicé el enfoque de la entrega cuando cambiaron las condiciones sin descartar el trabajo reutilizable.
 
 * ¿A qué me comprometo? Dedicar bloques semanales fijos al estudio práctico.
+
+
+## reflexion
+
+¿Qué aprendí? Integrar habilidades técnicas y blandas permite sostener entrevistas y retos reales con mayor claridad y criterio.
+Esta combinación de habilidades facilitará integrarme más rápido a los equipos, reducir reprocesos y aportar valor verificable desde las primeras semanas.
